@@ -1,65 +1,175 @@
-<h1 align="center">Hi 👋, I'm C</h1>
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
 
-<div align="center">
-  <a href="https://linkedin.com/in/c-luoai" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn badge" /></a>
-  <a href="https://devpost.com/cluo0005" target="_blank"><img src="https://img.shields.io/static/v1?message=Devpost&logo=devpost&label=&color=003E54&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Devpost badge" /></a>
-  <a href="https://www.youtube.com/@cluo0005" target="_blank"><img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="YouTube badge" /></a>
-  <a href="https://www.instagram.com/cluo0005/" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Instagram badge" /></a>
-</div>
+  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" height="135" alt="Coding from home — animated programmer"/>
 
-<h3 align="center">A passionate AI & XR Innovator</h3>
+  <h1>Chrysta Luo</h1>
 
-- 🔭 I’m currently working on **building AI agent to develop mobile app**
-- 👯 I’m looking to collaborate on **Meadowverse: a VR platform that blends immersive meditation with AI guidance and multilingual features, creating a personalized wellness experience**
+  <h3><i>Building intelligent systems for better living.</i></h3>
 
----
+  <p>
+    <b>CREATIVE TECHNOLOGIST</b><br/>
+    Robotics &amp; AI &nbsp;·&nbsp; Software Engineering &nbsp;·&nbsp; XR
+  </p>
 
-## 🔒 Notable Collaborations (Private Projects)
+  <br/>
 
-> 🔐 *Note: These are private repositories. Links may require access permissions.*
-
-### 🎮 [Constellation Science Popularizing](https://github.com/Dengkuntian/AuspiciousDayConstellation)
-**Tsinghua University** | Apr 2024 – Jun 2024  
-*Music-based science education game*
-
-* https:github.com/Dengkuntian/AuspiciousDayConstellation
-  
-### 🌊 [CoralCoro Quest](https://github.com/kenlau5678/CoralCoro_Quest)
-**Tsinghua University** | Oct 2024 – Feb 2025 
-*XR Rhythm Game with Sustainability Focus*
-
-* https://github.com/kenlau5678/CoralCoro_Quest
-
----
-
-🧠 Machine Learning & Computer Vision Frameworks  
-<p align="left"> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="40" height="40"/> </a> </p>
-
-💻 Programming Languages  
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/> </a> </p>
-
-🕹 Game Development & 3D  
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/></a> <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/></a> </p>
-
-🎨 Design & UI Tools  
-<p align="left"> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/></a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/></a> </p>
-
-🗄 Databases  
-<p align="left"> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/></a> </p>
-
-📱 Mobile Development  
-<p align="left">
-  <a href="https://developer.apple.com/ios/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="apple" width="40" height="40"/>
+  <a href="https://chrystaluo.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-B6EF52?style=for-the-badge&logo=googlechrome&logoColor=101113" height="26" alt="Portfolio"/>
   </a>
+  <a href="https://linkedin.com/in/c-luoai">
+    <img src="https://img.shields.io/badge/LinkedIn-101113?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I2RUY1MiI+PHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMxLjY4LTEuNjggMC0zLjM2LTEuNjgtMy4zNmExLjY4IDEuNjggMCAwIDAtMS42OCAxLjY4YzAgLjkyLjc1IDEuNjggMS42OCAxLjY4bTEuMzkgOS45NHYtOC4zN0g1LjV2OC4zN2gyLjc3eiIvPjwvc3ZnPg==" height="26" alt="LinkedIn"/>
+  </a>
+  <a href="https://devpost.com/cluo0005">
+    <img src="https://img.shields.io/badge/Devpost-101113?style=for-the-badge&logo=devpost&logoColor=B6EF52" height="26" alt="Devpost"/>
+  </a>
+  <a href="https://www.youtube.com/@cluo0005">
+    <img src="https://img.shields.io/badge/YouTube-101113?style=for-the-badge&logo=youtube&logoColor=B6EF52" height="26" alt="YouTube"/>
+  </a>
+  <a href="https://www.instagram.com/cluo0005/">
+    <img src="https://img.shields.io/badge/Instagram-101113?style=for-the-badge&logo=instagram&logoColor=B6EF52" height="26" alt="Instagram"/>
+  </a>
+
+</div>
+
+<br/>
+
+---
+
+<h2 align="center">Selected highlights</h2>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>ROBOTIC MANIPULATION</b><br/>
+      <b>Vision-Guided Pouring</b>
+      <h3>80/80 Trials</h3>
+      UR7e motion planning · Simulation trials passed<br/><br/>
+      <code>ROS 2</code> <code>MoveIt 2</code> <code>C++17</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>REINFORCEMENT LEARNING</b><br/>
+      <b>RL Robot Soccer Challenge</b>
+      <h3>Award of Excellence</h3>
+      MotrixArena S2 · Industry team<br/><br/>
+      <code>RL</code> <code>Robotics Simulation</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>INTERACTIVE GAME DESIGN</b><br/>
+      <b>Fungy Sudoku</b>
+      <h3>US$50,000 Prize</h3>
+      Best Use of Focused Interaction · Category prize<br/><br/>
+      <code>Meta Horizon Worlds</code> <code>Custom UI</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>AI APPLICATION DEVELOPMENT</b><br/>
+      <b>Meadow Dream</b>
+      <h3>2nd Place</h3>
+      Best Use of Novita AI · Zero Limits Hackathon<br/><br/>
+      <code>SwiftUI</code> <code>Firebase</code> <code>Novita AI</code>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  Explore full case studies, interactive demos, and more projects on
+  <a href="https://chrystaluo.github.io/"><b>my portfolio ↗</b></a>
 </p>
 
-☁️ Cloud  
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/></a> </p>
+<br/>
 
-<br clear="both">
+---
 
-<img src="https://raw.githubusercontent.com/cluo0005/cluo0005/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+<h2 align="center">Technical toolkit</h2>
+
+<table align="center">
+  <tr>
+    <td align="right" width="150"><b>Robotics &amp; AI</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=ros,pytorch,tensorflow,opencv" height="36" alt="ROS 2, PyTorch, TensorFlow, OpenCV"/>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" height="34" width="34" alt="Scikit-learn"/>
+      <br/>
+      MoveIt 2 · Gazebo · MuJoCo · Reinforcement Learning
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Programming</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=python,cpp,cs,java" height="36" alt="Python, C++, C#, Java"/>
+      <img src="https://skillicons.dev/icons?i=js,ts,swift" height="36" alt="JavaScript, TypeScript, Swift"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>XR &amp; 3D</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=unity,blender" height="36" alt="Unity, Blender"/>
+      <br/>
+      Meta Quest · Hand Tracking · Horizon Worlds
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Web &amp; Mobile</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=html,css,threejs,wordpress" height="36" alt="HTML, CSS, Three.js, WordPress"/>
+      <br/>
+      SwiftUI · Responsive Web · Accessibility
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Data &amp; Cloud</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=firebase,mongodb,aws,azure" height="36" alt="Firebase, MongoDB, AWS, Azure"/>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" height="34" width="34" alt="Oracle"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Design &amp; UI/UX</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=figma,ps,ai" height="36" alt="Figma, Adobe Photoshop, Adobe Illustrator"/>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+<details>
+  <summary><b>Selected collaborations</b></summary>
+
+  <br/>
+
+  <table align="center" width="100%">
+    <tr>
+      <td width="50%" valign="top">
+        <b>Constellation Science Popularizing</b>
+        <img src="https://img.shields.io/badge/Private-101113?style=flat-square" alt="Private repository"/>
+        <br/>
+        Tsinghua University · Apr–Jun 2024<br/><br/>
+        Music-based science education game.
+      </td>
+      <td width="50%" valign="top">
+        <b>CoralCoro Quest</b>
+        <img src="https://img.shields.io/badge/Private-101113?style=flat-square" alt="Private repository"/>
+        <br/>
+        Tsinghua University · Oct 2024–Feb 2025<br/><br/>
+        XR rhythm game with a sustainability focus.
+      </td>
+    </tr>
+  </table>
+
+  <p align="center">
+    <sub>
+      Source code is private. Explore selected demonstrations and case studies on
+      <a href="https://chrystaluo.github.io/"><b>my portfolio ↗</b></a>.
+    </sub>
+  </p>
+
+</details>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/cluo0005/cluo0005/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
+</div>

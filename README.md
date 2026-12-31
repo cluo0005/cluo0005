@@ -42,14 +42,14 @@
     <td width="50%" valign="top">
       <b>ROBOTIC MANIPULATION</b><br/>
       <b>Vision-Guided Pouring</b>
-      <h3>80/80 Trials</h3>
+      <p><strong>80/80 Trials</strong></p>
       UR7e motion planning · Simulation trials passed<br/><br/>
       <code>ROS 2</code> <code>MoveIt 2</code> <code>C++17</code>
     </td>
     <td width="50%" valign="top">
       <b>REINFORCEMENT LEARNING</b><br/>
       <b>RL Robot Soccer Challenge</b>
-      <h3>Award of Excellence</h3>
+      <p><strong>Award of Excellence</strong></p>
       MotrixArena S2 · Industry team<br/><br/>
       <code>RL</code> <code>Robotics Simulation</code>
     </td>
@@ -58,14 +58,14 @@
     <td width="50%" valign="top">
       <b>INTERACTIVE GAME DESIGN</b><br/>
       <b>Fungy Sudoku</b>
-      <h3>US$50,000 Prize</h3>
+      <p><strong>US$50,000 Prize</strong></p>
       Best Use of Focused Interaction · Category prize<br/><br/>
       <code>Meta Horizon Worlds</code> <code>Custom UI</code>
     </td>
     <td width="50%" valign="top">
       <b>AI APPLICATION DEVELOPMENT</b><br/>
       <b>Meadow Dream</b>
-      <h3>2nd Place</h3>
+      <p><strong>2nd Place</strong></p>
       Best Use of Novita AI · Zero Limits Hackathon<br/><br/>
       <code>SwiftUI</code> <code>Firebase</code> <code>Novita AI</code>
     </td>
